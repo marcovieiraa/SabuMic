@@ -1,0 +1,29 @@
+1 ICON "sabu.ico"
+
+1 VERSIONINFO
+FILEVERSION 2,0,2,0
+PRODUCTVERSION 2,0,2,0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS 0x40004L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041604b0"
+        BEGIN
+            VALUE "CompanyName", "SabuDev"
+            VALUE "FileDescription", "SabuMic - microfone limpo com IA (supressao de ruido)"
+            VALUE "FileVersion", "2.0.2"
+            VALUE "InternalName", "SabuMic"
+            VALUE "OriginalFilename", "SabuMic.exe"
+            VALUE "ProductName", "SabuMic"
+            VALUE "ProductVersion", "2.0.2"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x416, 1200
+    END
+END

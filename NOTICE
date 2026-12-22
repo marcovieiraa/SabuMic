@@ -1,0 +1,21 @@
+SabuMic — third-party components
+================================
+
+nnnoiseless (AI noise suppression, Rust port of RNNoise)
+  License: BSD-3-Clause
+  https://github.com/jneem/nnnoiseless
+  RNNoise itself: https://github.com/xiph/rnnoise (BSD-3-Clause)
+
+windows crate (Win32 API bindings)
+  License: MIT OR Apache-2.0
+  https://github.com/microsoft/windows-rs
+
+VB-CABLE (virtual audio cable driver) — NOT included in this repository
+  Copyright VB-Audio Software. Donationware.
+  Downloaded at runtime from the official site: https://vb-audio.com/Cable/
+  This project does not bundle or redistribute the VB-CABLE driver.
+
+Logo (assets/sabumic-logo.png)
+  Fan illustration inspired by the character Cait Sith. Character rights
+  belong to their respective owners. The logo is not covered by the MIT
+  license of the code.
