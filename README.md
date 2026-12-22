@@ -2,7 +2,7 @@
   <img src="assets/sabumic-logo.png" alt="SabuMic" width="220">
 </p>
 
-<h1 align="center">SabuMic</h1>
+<h1 align="center">SabuMic - noise suppressor</h1>
 
 <p align="center">
   <b>Supressão de ruído por IA no microfone do sistema inteiro, em um único .exe em Rust.</b><br>
